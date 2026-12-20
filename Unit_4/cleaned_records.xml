@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ETLReport student="Manjeet Kumar" erp="RU-25-11746" unit="Unit 4 - Q4.2">
+  <SummaryStatistics>
+    <total_records>12</total_records>
+    <mean_score>78.38</mean_score>
+    <min_score>54.5</min_score>
+    <max_score>95.0</max_score>
+    <filter_threshold>75.0</filter_threshold>
+    <GroupCounts>
+      <Group name="CSE">4</Group>
+      <Group name="ECE">3</Group>
+      <Group name="ME">2</Group>
+      <Group name="IT">3</Group>
+    </GroupCounts>
+  </SummaryStatistics>
+  <FilteredRecords>
+    <Record id="S01">
+      <Name>Manjeet Kumar</Name>
+      <Category>CSE</Category>
+      <Score>91.5</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S02">
+      <Name>Aarav Sharma</Name>
+      <Category>CSE</Category>
+      <Score>84.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S03">
+      <Name>Priya Nair</Name>
+      <Category>ECE</Category>
+      <Score>78.5</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S05">
+      <Name>Sneha Iyer</Name>
+      <Category>CSE</Category>
+      <Score>95.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S07">
+      <Name>Ananya Gupta</Name>
+      <Category>IT</Category>
+      <Score>88.5</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S09">
+      <Name>Neha Joshi</Name>
+      <Category>IT</Category>
+      <Score>81.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S10">
+      <Name>Aditya Rao</Name>
+      <Category>CSE</Category>
+      <Score>76.0</Score>
+      <Status>Active</Status>
+    </Record>
+    <Record id="S12">
+      <Name>Rahul Mehta</Name>
+      <Category>IT</Category>
+      <Score>90.0</Score>
+      <Status>Active</Status>
+    </Record>
+  </FilteredRecords>
+</ETLReport>

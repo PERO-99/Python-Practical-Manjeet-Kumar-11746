@@ -1,0 +1,22 @@
+==================================================
+           SERVER LOG ANALYSIS REPORT             
+  Name: Manjeet Kumar | ERP: RU-25-11746          
+  Unit 4 | Q4.1 Multi-File Log Analyzer           
+==================================================
+Log Source      : server.log
+Total Lines     : 22
+Total Words     : 184
+Total Characters: 1368
+
+Severity Breakdown:
+  INFO          : 12
+  WARNING       : 5
+  ERROR         : 5
+
+Top 5 Most Frequent Message Words:
+  1. on           -> 5
+  2. user         -> 5
+  3. for          -> 5
+  4. server       -> 3
+  5. to           -> 3
+==================================================

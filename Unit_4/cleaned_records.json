@@ -1,0 +1,76 @@
+{
+  "student": "Manjeet Kumar",
+  "erp": "RU-25-11746",
+  "unit": "Unit 4 - Q4.2",
+  "summary_statistics": {
+    "total_records": 12,
+    "mean_score": 78.38,
+    "min_score": 54.5,
+    "max_score": 95.0,
+    "count_per_group": {
+      "CSE": 4,
+      "ECE": 3,
+      "ME": 2,
+      "IT": 3
+    },
+    "filter_threshold": 75.0
+  },
+  "filtered_records": [
+    {
+      "ID": "S01",
+      "Name": "Manjeet Kumar",
+      "Category": "CSE",
+      "Score": 91.5,
+      "Status": "Active"
+    },
+    {
+      "ID": "S02",
+      "Name": "Aarav Sharma",
+      "Category": "CSE",
+      "Score": 84.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "S03",
+      "Name": "Priya Nair",
+      "Category": "ECE",
+      "Score": 78.5,
+      "Status": "Active"
+    },
+    {
+      "ID": "S05",
+      "Name": "Sneha Iyer",
+      "Category": "CSE",
+      "Score": 95.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "S07",
+      "Name": "Ananya Gupta",
+      "Category": "IT",
+      "Score": 88.5,
+      "Status": "Active"
+    },
+    {
+      "ID": "S09",
+      "Name": "Neha Joshi",
+      "Category": "IT",
+      "Score": 81.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "S10",
+      "Name": "Aditya Rao",
+      "Category": "CSE",
+      "Score": 76.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "S12",
+      "Name": "Rahul Mehta",
+      "Category": "IT",
+      "Score": 90.0,
+      "Status": "Active"
+    }
+  ]
+}
